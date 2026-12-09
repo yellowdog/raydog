@@ -23,6 +23,8 @@ YellowDog finds compute and runs work on it. RayDog uses both halves.
 - A **task group** holds tasks that share how they are to be run: the type of task, a time limit, and a **worker tag** that says which workers may take them. A worker takes a task only if its own tag matches.
 - A **task** is one thing to run: for RayDog, a ``bash`` script. A task waits until a matching worker is free, runs there, and ends as completed, failed, or aborted if it was cancelled while running. Its output can be read in the YellowDog portal.
 
+For more, see the `YellowDog documentation <https://docs.yellowdog.ai>`_.
+
 Ray in brief
 ------------
 
@@ -46,6 +48,8 @@ Ray runs Python functions and classes across many machines as if they were one.
 
 - Ray's **cluster launcher** (``ray up``, ``ray down``) creates clusters on a cloud through a **node provider**, a plug-in that knows how to create and remove nodes there. RayDog's Autoscaler is a node provider for YellowDog.
 - Ray's **autoscaler** runs on the head node. It looks at the resources that waiting tasks and actors are asking for, asks the node provider for more worker nodes when there are not enough, and gives back nodes that have been idle.
+
+For more, see Ray's documentation on `its core concepts <https://docs.ray.io/en/latest/core/key-concepts.html>`_, `clusters <https://docs.ray.io/en/latest/cluster/key-concepts.html>`_, `jobs <https://docs.ray.io/en/latest/cluster/running-applications/job-submission/index.html>`_, and `the cluster launcher and autoscaler <https://docs.ray.io/en/latest/cluster/vms/index.html>`_.
 
 Words that mean two things
 --------------------------

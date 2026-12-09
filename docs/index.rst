@@ -18,7 +18,7 @@ Both come with the ``raydog`` command, for seeing what clusters exist and shutti
 A first look
 ------------
 
-To run a cluster now, follow the :doc:`quickstart`: it starts one from the examples in the repository, with the Autoscaler or the Builder, runs a job on it and shuts it down.
+To run a cluster now, follow the :doc:`quickstart`: it starts one from the examples in the repository, with the Autoscaler or the Builder, runs a job on it and shuts it down. If you are new to YellowDog or to Ray, :doc:`background` gives the parts of each that RayDog relies on.
 
 With the Autoscaler:
 

@@ -41,9 +41,13 @@ exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 _GITHUB = "https://github.com/yellowdog/raydog"
 _REF = f"v{release}" if re.fullmatch(r"\d+\.\d+\.\d+", release) else "main"
 
-# :repo:`examples/builder` links to a file or directory in the repository, at
-# this version, shown as its path; GitHub shows a file at a 'tree' address too
-extlinks = {"repo": (f"{_GITHUB}/tree/{_REF}/%s", "%s")}
+# :repo:`examples/builder` links to a directory in the repository, at this
+# version, shown as its path, and :repo-file:`examples/x.sh` to a file (GitHub
+# redirects a file's 'tree' address to its 'blob' one)
+extlinks = {
+    "repo": (f"{_GITHUB}/tree/{_REF}/%s", "%s"),
+    "repo-file": (f"{_GITHUB}/blob/{_REF}/%s", "%s"),
+}
 
 # make docs-linkcheck: GitHub and the YellowDog documentation and Portal make a
 # page's '#...' anchors in the browser, where the checker cannot see them, so it

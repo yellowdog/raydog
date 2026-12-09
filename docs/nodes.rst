@@ -82,7 +82,7 @@ Image families are managed in the YellowDog portal, under images.
 Setting nodes up at boot
 ------------------------
 
-The simplest arrangement uses a plain Ubuntu image and gives each node type a setup script as ``userdata``, which runs once, as root, when an instance first boots. The examples include one: :repo:`examples/autoscaler/scripts/node-setup.sh`. It installs Python and Ray with ``uv`` into ``/opt/raydog/venv``, installs the YellowDog Agent, and authorises your SSH public key for the Agent's user.
+The simplest arrangement uses a plain Ubuntu image and gives each node type a setup script as ``userdata``, which runs once, as root, when an instance first boots. The examples include one: :repo-file:`examples/autoscaler/scripts/node-setup.sh`. It installs Python and Ray with ``uv`` into ``/opt/raydog/venv``, installs the YellowDog Agent, and authorises your SSH public key for the Agent's user.
 
 One detail of that script matters if you write your own: **install the Agent last**. The moment the Agent starts, the node is offered work, so everything a start script needs must already be in place.
 
